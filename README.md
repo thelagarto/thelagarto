@@ -127,8 +127,8 @@ Privacy & Communication
 ---
 File sharing
 
-![eMule](https://img.shields.io/badge/eMule-336699?style=flat-square)
 ![eMule](./emule.svg)
+
 ---
 Knowledge Management
 
