@@ -125,6 +125,11 @@ Privacy & Communication
 ![NordVPN](https://img.shields.io/badge/NordVPN-4687FF?style=flat-square&logo=nordvpn&logoColor=white)
 
 ---
+File sharing
+
+![eMule](https://img.shields.io/badge/eMule-336699?style=flat-square)
+![eMule](./emule.svg)
+---
 Knowledge Management
 
 ![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white)
