@@ -18,10 +18,11 @@
 ![Try Harder](https://img.shields.io/badge/TRY_HARDER-CC0000?style=for-the-badge)
 
 ---
-Profiles
+My content
 
 [![Nostr](https://img.shields.io/badge/Nostr-8E30EB?style=flat-square&logoColor=white)](https://njump.me/npub1fer774q9z7n7t3xlzyvgs8qu70f9x9f725adfjc8p957jz6kc7esnpjn0j)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carbit/)
+[![Publicaciones](https://img.shields.io/badge/Publicaciones-FF6634?style=flat-square&logo=linkedin&logoColor=white)](https://thelagarto.github.io/publicaciones/)
 
 ---
 Pentesting 
